@@ -1,0 +1,14 @@
+
+if __name__ == '__main__':
+    s = input()
+    counts={}
+    for char in s:
+        counts[char]=counts.get(char,0)+1
+        
+    sorted_char=sorted(counts.items(),key= lambda x:(-x[1],x[0]))
+   
+    for char,count in sorted_char[:3]:
+        
+        print(char,count)
+     
+             
